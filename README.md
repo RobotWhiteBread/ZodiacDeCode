@@ -1,25 +1,21 @@
-# ZodiacDeCode
+﻿# ZodiacDeCode
 
-**Archival cross-referencing and cipher-structure analysis of the public Zodiac record.**
+**Archival cross-referencing applied to a public historical record.**
 
-ZodiacDeCode applies the same document-intelligence architecture as [NEXUS](https://github.com/RobotWhiteBread/NEXUS) to one of the most-studied cold cases in American history: the Zodiac case's public record, including the cipher corpus (Z408, Z340, Z13, Z32) and period government records such as military service registers.
+ZodiacDeCode points the same document-intelligence architecture as [NEXUS](https://github.com/RobotWhiteBread/NEXUS) at the public archival record surrounding the Zodiac case. The approach is the unglamorous one: treat the archive as a dataset, cross-reference systematically rather than anecdotally, and hold any pattern to the same statistical standard as any other corpus.
 
-The approach is not "solve the cipher with a clever trick." It is the boring, disciplined version: treat the archival record as a dataset, cross-reference systematically instead of anecdotally, and analyze cipher structure with the same statistical care used on any other corpus.
+## Status
 
-## What the instrument does
+Exploratory, in private development. Methods and findings are not published here.
 
-- Digitizes and structures period archival records into queryable form
-- Cross-references names, dates, places, and service details across independent sources
-- Analyzes cipher structure (symbol distributions, transposition patterns, homophone behavior) alongside the documentary record rather than in isolation
+## A note on scope
 
-## A note on tone
+This case involves real victims and real families. The project treats the record accordingly: no sensationalism, no public accusations, and no naming of persons of interest, now or later. Given the subject matter, the bar for a defensible conclusion is set deliberately high, and material that does not clear it stays private permanently rather than becoming speculation.
 
-This case involves real victims and real families. This project treats the record with that weight: no sensationalism, no public accusations, no naming of persons of interest. Hypotheses stay private until they are defensible, and given the subject matter the bar for "defensible" is set deliberately high.
+## What is public
 
-## Stack
-
-`Python` · `OCR tooling` · `pandas` · `SQLite` · `statistical analysis`
+The claims-audit discipline behind this work is published separately and domain-neutral, as **[research-defensibility-kit](https://github.com/RobotWhiteBread/research-defensibility-kit)**.
 
 ---
 
-Anima Audire, LLC · [Profile](https://github.com/RobotWhiteBread)
+Anima Audire, LLC Â· [Profile](https://github.com/RobotWhiteBread)
