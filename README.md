@@ -18,4 +18,4 @@ The claims-audit discipline behind this work is published separately and domain-
 
 ---
 
-Anima Audire, LLC Â· [Profile](https://github.com/RobotWhiteBread)
+Anima Audire, LLC · [Profile](https://github.com/RobotWhiteBread)
